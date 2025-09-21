@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Html Form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <form action="#" method="post" enctype="multipart/form-data">
+      <div style="text-align: center;"> <img src= "https://www.creativeitinstitute.com/images/logo/logo1718088965.png" alt="Creative IT"> </div>
+     <h2 style="text-align:center; font-size:30px; font-weight:bold; text-decoration: underline; text-decoration-color: rgba(0, 0, 0, 0.411);">Creative IT Student Survey Form</h2>
+<div class="name-row">
+            <div style="flex:1;">
+                <label class="name" for="fname">First Name:</label>
+                <input class="name" type="text" id="fname" name="fname" placeholder="Type your First Name" required>
+            </div>
+            <div style="flex:1;">
+                <label class="name" for="lname">Last Name:</label>
+                <input class="name" type="text" id="lname" name="lname" placeholder="Type Your Last Name" required>
+            </div>
+        </div>
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="example@yourdomain.com" required>
+
+      <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Create a secure password" required>
+
+
+      <label for="phone">Phone Number:</label>
+      <input type="number" id="phone" name="phone" placeholder="+8801XXXXXXXXX">
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="12" max="100" placeholder="Enter your age">
+
+      <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male" class="inline">
+        <label for="male" class="inline">Male</label>
+        <input type="radio" id="female" name="gender" value="Female" class="inline">
+        <label for="female" class="inline">Female</label>
+        <input type="radio" id="other" name="gender" value="Other" class="inline">
+        <label for="other" class="inline">Other</label> <br><br> 
+
+
+        <label for="city">Select your City:</label>
+        <select id="city" name="city">
+            <option>Dhaka</option>
+            <option selected>Chittagong</option>
+            <option>Sylhet</option>
+            <option>Khulna</option>
+            <option>Barishal</option>
+            <option>Rangpur</option>
+            <option>Mymensingh</option>
+            <option>Rajshahi</option>
+            <option disabled>Tangail</option>
+        </select><br><br>
+
+
+                <label for="language">Select Language:</label>
+        <select id="language" name="language">
+          <option selected>Bangla</option>
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Urdu</option>
+                <option>Arabic</option>
+                <option>French</option>
+                <option>Spanish</option>
+                <option>Chinese</option>
+          </select><br><br>
+
+      <label for="course">Which Course are you enrolled in?</label>
+      <select id="course" name="course" required>
+      <option value="graphic">Graphic Design</option>
+        <option selected value="web">Web Development</option>
+        <option value="digital">Digital Marketing</option>
+        <option value="uiux">UI/UX Design</option>
+        <option value="cyber">Cyber Security</option>
+        <option value="professional">Professional Office Application</option>
+      </select><br><br>
+
+      <label>Mode of Learning:</label>
+      <input type="radio" id="online" name="mode of learning" value="Online" class="inline">
+        <label for="online" class="inline">Online</label><br>
+        <input type="radio" id="offline" name="mode of learning" value="Offline" class="inline">
+        <label for="offline" class="inline">Offline</label><br><br>
+      
+        <label>Why did you choose Creative IT?</label>
+      <input type="radio" id="quality" name="reason" value="Quality" class="inline">
+      <label for="quality" class="inline">Quality Training</label><br>
+      <input type="radio" id="international" name="reason" value="International" class="inline">
+      <label for="international" class="inline">International Certification</label><br>
+      <input type="radio" id="job" name="reason" value="Job Placement" class="inline">
+      <label for="job" class="inline">Job Placement Support</label><br>
+      <input type="radio" id="Friend" name="reason" value="Friend/Family" class="inline">
+      <label for="Friend" class="inline">Friend/Family Recommendation</label><br>
+      <input type="radio" id="other1" name="reason" value="Other" class="inline">
+      <label for="other1" class="inline">Other</label><br><br>
+      
+
+      <label>Hobbies / Interests:</label>
+        <input type="checkbox" checked id="reading" name="hobby" value="reading" class="inline">
+        <label for="reading" class="inline">Reading</label>
+        <input type="checkbox" id="traveling" name="hobby" value="traveling" class="inline"> 
+        <label for="traveling" class="inline">Traveling</label>
+        <input type="checkbox" id="gaming" name="hobby" value="gaming" class="inline"> 
+        <label for="gaming" class="inline">Gaming</label>
+        <input type="checkbox" checked id="music" name="hobby" value="music" class="inline"> 
+        <label for="music" class="inline">Music</label><br>
+        <input type="checkbox" id="coding" name="hobby" value="coding" class="inline"> 
+        <label for="coding" class="inline">Coding</label>
+        <input type="checkbox" id="other2" name="hobby" value="other" class="inline"> 
+        <label for="other2" class="inline">Other</label><br><br>
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+        
+      
+      <label for="skill">Favourite IT Skill / Tool:</label>
+      <input type="text" id="skill" name="skill" placeholder="e.g. Photoshop, Python, SEO..."><br><br>
+
+      <label>How many hours do you spend daily on developing your skills?</label>
+
+        <input type="radio" id="Less than 2 Hours" name="hours" value="Less than 2 Hours" class="inline">
+        <label for="Less than 2 Hours" class="inline">Less than 2 Hours</label><br>
+        <input type="radio" id="2–4 Hours" name="hours" value="2–4 Hours" class="inline">
+        <label for="2–4 Hours" class="inline">2–4 Hours</label><br>
+        <input type="radio" id="5–6 Hours" name="hours" value="5–6 Hours" class="inline">
+        <label for="5–6 Hours" class="inline">5–6 Hours</label><br>
+        <input type="radio" id="More than 6 Hours" name="hours" value="More than 6 Hours" class="inline">
+        <label for="More than 6 Hours" class="inline">More than 6 Hours</label><br><br>
+
+      <label for="satisfaction">Rate Your Satisfaction (1-10):</label>
+      <input type="number" id="satisfaction" name="satisfaction" min="1" max="10" required><br><br>
+
+    <label for="skillRange">Skill Development (minutes per day):</label>
+    <input type="range" id="skillRange" name="skillRange" min="0" max="180" step="10">
+
+
+      <label>Would you recommend Creative IT to others?</label>
+      
+        <input type="radio" id="yes" name="recommend" value="yes" class="inline">
+        <label for="yes" class="inline">Yes</label><br>
+        <input type="radio" id="no" name="recommend" value="no" class="inline">
+        <label for="no" class="inline">No</label><br><br>
+        
+
+      <label for="dob">Signing Time:</label>
+      <input type="datetime-local" id="dob" name="dob"><br><br>
+      <label for="file">Upload Your Professional Photo:</label>
+        <input type="file" id="file" name="photo"><br><br>
+
+      <label for="feedback">Your Feedback / Suggestions:</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here..."></textarea>
+
+      <button type="submit">Submit Survey</button>
+      <button type="reset">Reset Survey</button>
+    </form>
+  </div>
+</body>
+</html>
